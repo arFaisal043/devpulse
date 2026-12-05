@@ -14,15 +14,3 @@ export const sendSuccess = (
   });
 };
 
-export const sendError = (
-  res: Response,
-  statusCode: number,
-  message: string,
-  errors?: any,
-) => {
-  res.status(statusCode).json({
-    success: false,
-    message,
-    errors,
-  });
-};

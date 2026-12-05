@@ -439,9 +439,3 @@ Authorization: <JWT_TOKEN>
 
 ---
 
-
-> 💡 **Pro Tips:**
-> 
-> - Ensure your GitHub repo has **at least 10 meaningful commits** showing progressive development
-> - Avoid single-commit submissions
-> - Double-check all links are publicly accessible before submitting

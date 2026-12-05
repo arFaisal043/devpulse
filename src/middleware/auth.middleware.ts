@@ -37,7 +37,7 @@ export const authMiddleware = async ( req: Request, res: Response, next: NextFun
       throw new CustomError("User not found!", StatusCodes.NOT_FOUND);
     }
 
-    // __________ 5. Role based auth (RBAC)
+    // __________ 4. Role based auth (RBAC)
 
     //console.log("Auth Role: ", user.role) ;
     const userRoleList = ["contributor", "maintainer"];

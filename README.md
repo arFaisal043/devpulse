@@ -107,6 +107,22 @@ src/
 
 ---
 
+## 🧪 Testing
+
+Automated unit and integration tests are implemented with **Vitest**, **Supertest**, and **TypeScript** (`81` tests total: `44` unit tests in `tests/unit/` and `37` integration tests in `tests/integration/` running against an isolated `devpulse_test` PostgreSQL database).
+
+```bash
+# Run unit tests only (no DB required)
+npx vitest run tests/unit
+
+# Run full unit + integration test suite
+npx vitest run
+```
+
+See [tests/README.md](./tests/README.md) for the full testing documentation, database isolation details, coverage breakdown, results, and findings.
+
+---
+
 ## 👥 Author
 
 **Abdur Rahman Faisal**  
